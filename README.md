@@ -24,6 +24,16 @@ Total: **4,281** lines of code across **67** files in the top 5 languages.
 | AsciiDoc | 385 | 0 | 72 | 10 |
 | Sh | 316 | 172 | 58 | 2 |
 
+## OpenSSF Scorecard
+
+Overall score: **3.6 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (1/10) — Found 3/30 approved changesets -- score normalized to 1
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/kordamp/pomchecker>
@@ -47,12 +57,12 @@ Total: **4,281** lines of code across **67** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-03 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-05 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 360d | 2025-12-07 | 2 | 0 | 2 | 2 | 1 | 10 |
-| last720d | 2024-12-12 | 2 | 1 | 3 | 3 | 3 | 13 |
+| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-08 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 360d | 2025-12-10 | 2 | 0 | 2 | 2 | 1 | 10 |
+| last720d | 2024-12-15 | 2 | 1 | 3 | 3 | 3 | 13 |
 
 ## Release assets
 
@@ -80,4 +90,4 @@ Install metadata for pomchecker lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:28:40Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:19:58Z._
