@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 9108121,
       "digest": "sha256:4b19b67ffee054885222cbab74b68736d930f63edb47cddb01a305fed4da3a84",
-      "download_count": 18441,
+      "download_count": 18507,
       "created_at": "2026-02-27T15:26:38Z",
       "updated_at": "2026-02-27T15:26:38Z",
       "browser_download_url": "https://github.com/kordamp/pomchecker/releases/download/v1.15.0/pomchecker-1.15.0.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 64,
       "digest": "sha256:df4aed63fc533075ea9f8456afdf54338efe6d23693304265a814794d412650d",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-02-27T15:26:39Z",
       "updated_at": "2026-02-27T15:26:39Z",
       "browser_download_url": "https://github.com/kordamp/pomchecker/releases/download/v1.15.0/pomchecker-1.15.0.zip.sha256"
